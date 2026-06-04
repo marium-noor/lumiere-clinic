@@ -7,7 +7,6 @@ export const CLINIC = {
   phone: "(312) 555-0194",
   phoneHref: "tel:+13125550194",
   email: "hello@lumiereskin.com",
-  whatsapp: "13125550194",
   address: {
     street: "14 Bloom Street, Suite 3",
     city: "Chicago",
